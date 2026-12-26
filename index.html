@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Tide: help launch a second clean-up boat</title>
+<meta name="description" content="Second Tide clears rubbish from a Manila river. Help raise ₱850,000 in 30 days for a second boat. A concept project that takes no payments.">
+<meta name="author" content="Marn">
+<meta name="theme-color" content="#DCE1CF">
+<meta property="og:title" content="We have one boat, Help us launch the second!">
+<meta property="og:description" content="Second Tide is raising ₱850,000 in 30 days for a second river clean-up boat. A concept project that takes no payments.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/img/share-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/BigSh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Hanken.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // The opening tide only plays from the top of the page, and never for people who prefer less motion.
+  const root = document.documentElement;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    root.classList.add('motion');
+    if (!location.hash && scrollY < 40) root.classList.add('intro');
+    setTimeout(() => root.dataset.ready || root.classList.remove('intro', 'motion'), 4000);
+  }
+</script>
+<link rel="stylesheet" href="/src/style.css">
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the campaign</a>
+
+<main id="main" tabindex="-1">
+
+<section class="hero" aria-labelledby="h-hero">
+  <div class="stage">
+    <p class="brand display">Second Tide</p>
+    <p class="concept">Concept project</p>
+    <h1 id="h-hero">We have one boat, <br class="wide">Help us launch the second!</h1>
+
+    <div class="tide">
+      <div class="boat" aria-hidden="true">
+        <img src="/img/boat-none-1600.webp" srcset="/img/boat-none-800.webp 800w, /img/boat-none-1600.webp 1600w" sizes="(max-width: 899px) 90vw, 56vw" width="1600" height="406" alt="">
+        <img class="boat-now" src="/img/boat-now-1600.webp" srcset="/img/boat-now-800.webp 800w, /img/boat-now-1600.webp 1600w" sizes="(max-width: 899px) 90vw, 56vw" width="1600" height="406" alt="" fetchpriority="high">
+      </div>
+      <div class="deep"></div>
+      <img class="reflection" src="/img/reflection.webp" width="900" height="117" alt="">
+      <svg class="surface" aria-hidden="true"><path/></svg>
+    </div>
+
+    <div class="under">
+      <div class="total">
+        <p class="display figure" data-total>₱512,000</p>
+        <p>raised of ₱850,000. The water on this page sits at the same level.</p>
+      </div>
+      <div class="ask">
+        <p class="lead">Second Tide clears rubbish from a Manila river. One boat can't cover our whole stretch, so we're raising ₱850,000 in 30 days to build another.</p>
+        <div class="ask-row">
+          <button class="btn" type="button" data-donate>Donate</button>
+          <p class="days">12 days left, <span>closes 31 January</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="gauge" role="img" aria-label="60% of the goal raised" data-gauge><i class="fill"></i></div>
+    <p class="percent" aria-hidden="true" data-percent>60%</p>
+  </div>
+</section>
+
+<section class="tides" aria-labelledby="h-tides">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-tides">Thirty days, <br>thirty tides</h2>
+      <p>Each tide is one day of giving. The clock follows the real closing date and never resets.</p>
+    </div>
+    <div class="chart" role="img" aria-label="Giving on each of the 18 days so far. Day 16 was the highest, when the hull was paid for. Twelve days are still to come.">
+      <svg viewBox="0 0 1312 284" preserveAspectRatio="none"></svg>
+      <p class="mark-peak">Day 16, hull paid for</p>
+      <p class="mark-today">Today, day 18</p>
+    </div>
+    <div class="ends"><span>2 January</span><span>31 January</span></div>
+  </div>
+</section>
+
+<section class="story" aria-labelledby="h-story">
+  <div class="story-head">
+    <h2 id="h-story">One morning, from low water to high</h2>
+    <div>
+      <p><span class="drag-hint">Drag the boat along the tide to follow the crew. </span>River sound stays off until you tap it.</p>
+      <button class="btn line" type="button" aria-pressed="false" data-sound>Play river sound</button>
+    </div>
+  </div>
+  <svg class="line-wide" viewBox="0 0 1440 970" preserveAspectRatio="none" aria-hidden="true"><path class="bank" d="M0,464 C260,464 300,640 560,640 C900,640 940,150 1440,120 L1440,970 L0,970 Z"/><path class="tideline" d="M0,464 C260,464 300,640 560,640 C900,640 940,150 1440,120"/></svg>
+  <svg class="line-tall" viewBox="0 0 390 2010" preserveAspectRatio="none" aria-hidden="true"><path class="bank" d="M0,514 C160,514 120,820 250,900 C420,1000 60,1200 90,1420 C120,1620 390,1560 390,1760 L390,2010 L0,2010 Z"/><path class="tideline" d="M0,514 C160,514 120,820 250,900 C420,1000 60,1200 90,1420 C120,1620 390,1560 390,1760"/></svg>
+  <ol class="morning">
+    <li style="--x:64;--y:400;--w:360;--h:300;--mx:20;--my:250;--mw:290;--mh:200">
+      <div class="shot"><img loading="lazy" src="/img/silhouette-900.webp" srcset="/img/silhouette-480.webp 480w, /img/silhouette-900.webp 900w" sizes="(max-width: 899px) 75vw, 25vw" width="900" height="750" alt="Someone paddles a narrow wooden boat across the river in low light."></div>
+      <p><time class="display">5:10</time><span>We are on the water before the heat.</span></p>
+    </li>
+    <li style="--x:300;--y:840;--w:250;--h:250;--mx:170;--my:530;--mw:200;--mh:200">
+      <div class="shot"><img loading="lazy" src="/img/bottle-900.webp" srcset="/img/bottle-480.webp 480w, /img/bottle-900.webp 877w" sizes="(max-width: 899px) 52vw, 18vw" width="877" height="877" alt="A clear plastic bottle floats in green water."></div>
+      <p><time class="display">5:40</time><span>Low tide shows what came down overnight.</span></p>
+    </li>
+    <li style="--x:590;--y:440;--w:290;--h:350;--mx:20;--my:820;--mw:230;--mh:270">
+      <div class="shot"><img loading="lazy" src="/img/nethands-900.webp" srcset="/img/nethands-480.webp 480w, /img/nethands-900.webp 900w" sizes="(max-width: 899px) 60vw, 21vw" width="900" height="1087" alt="Two hands haul in a wet fishing net."></div>
+      <p><time class="display">6:20</time><span>The nets go over first.</span></p>
+    </li>
+    <li style="--x:868;--y:868;--w:230;--h:310;--mx:190;--my:1160;--mw:180;--mh:250">
+      <div class="shot"><img loading="lazy" src="/img/crewone-900.webp" srcset="/img/crewone-480.webp 480w, /img/crewone-900.webp 807w" sizes="(max-width: 899px) 47vw, 16vw" width="807" height="1088" alt="A crew member bends to pick rubbish off the shore into a white sack."></div>
+      <p><time class="display">7:30</time><span>Most of it is bottles.</span></p>
+    </li>
+    <li style="--x:1110;--y:430;--w:266;--h:220;--mx:20;--my:1490;--mw:250;--mh:170">
+      <div class="shot"><img loading="lazy" src="/img/crewbend-900.webp" srcset="/img/crewbend-480.webp 480w, /img/crewbend-900.webp 900w" sizes="(max-width: 899px) 65vw, 19vw" width="900" height="744" alt="Two crew members fill sacks with rubbish on the shore."></div>
+      <p><time class="display">9:00</time><span>The sacks are full, so we turn back.</span></p>
+    </li>
+    <li style="--x:1110;--y:860;--w:266;--h:200;--mx:140;--my:1740;--mw:230;--mh:170">
+      <div class="shot"><img loading="lazy" src="/img/estero-900.webp" srcset="/img/estero-480.webp 480w, /img/estero-900.webp 900w" sizes="(max-width: 899px) 60vw, 19vw" width="900" height="676" alt="Houses crowd both sides of a narrow city waterway."></div>
+      <p><time class="display">9:15</time><span>The water past the bridge waits for another day.</span></p>
+    </li>
+  </ol>
+  <div class="marker" hidden><svg viewBox="0 0 872 214" aria-hidden="true"><use href="/img/art.svg#hull"/></svg></div>
+</section>
+
+<section class="settle" aria-labelledby="h-settle">
+  <div class="wrap head">
+    <h2 id="h-settle">What the money settles into</h2>
+    <p>Each layer is as deep as its cost, and the orange on the gauge shows how far along it is.</p>
+  </div>
+  <div class="layers">
+    <div class="layer fuel" style="--cost:80;--c:#766440">
+      <h3>Fuel</h3><p class="sub">First three months</p>
+      <div class="art"><svg viewBox="0 0 62 85" aria-hidden="true"><use href="/img/art.svg#fuel"/></svg><svg viewBox="0 0 62 85" aria-hidden="true"><use href="/img/art.svg#fuel"/></svg></div>
+      <p class="price display">₱80,000</p><i class="fill" data-part="3"></i>
+    </div>
+    <div class="layer nets" style="--cost:120;--c:#6F5E3C">
+      <h3>Nets</h3><p class="sub">And safety gear</p>
+      <div class="art"><svg viewBox="0 0 174 112" aria-hidden="true"><use href="/img/art.svg#net"/></svg></div>
+      <p class="price display">₱120,000</p><i class="fill" data-part="2"></i>
+    </div>
+    <div class="layer engine" style="--cost:250;--c:#5F5033">
+      <h3>Engine</h3>
+      <div class="art"><svg viewBox="0 0 204 240" aria-hidden="true"><use href="/img/art.svg#engine"/></svg></div>
+      <p class="price display">₱250,000</p><i class="fill" data-part="1"></i>
+    </div>
+    <div class="layer hull" style="--cost:400;--c:#4A4129">
+      <h3>Hull</h3>
+      <div class="art"><svg viewBox="0 0 872 214" aria-hidden="true"><use href="/img/art.svg#hull"/></svg></div>
+      <p class="price display">₱400,000</p><i class="fill" data-part="0"></i>
+    </div>
+    <div class="gauge" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="give" aria-labelledby="h-give" id="give">
+  <div class="wrap">
+    <h2 id="h-give">Raise the water a little</h2>
+    <form data-give>
+      <fieldset class="cards">
+        <legend class="sr">Choose a gift</legend>
+        <label class="card gloves"><input class="sr" type="radio" name="gift" value="gloves"><b class="display">₱250</b><span>A pair of gloves</span><img src="/img/gloves.webp" width="366" height="453" alt="" loading="lazy"></label>
+        <label class="card net"><input class="sr" type="radio" name="gift" value="net" checked><b class="display">₱1,000</b><span>A net</span><img class="on-dark" src="/img/net-light.webp" width="355" height="600" alt="" loading="lazy"><img class="on-light" src="/img/net.webp" width="355" height="600" alt="" loading="lazy"></label>
+        <label class="card fuel"><input class="sr" type="radio" name="gift" value="fuel"><b class="display">₱5,000</b><span>A day of fuel</span><img src="/img/fuel.webp" width="420" height="580" alt="" loading="lazy"></label>
+        <label class="card own"><input class="sr" type="radio" name="gift" value="own"><b class="display">Your amount</b><span>Goes to the engine next</span></label>
+      </fieldset>
+      <div class="give-row">
+        <button class="btn" type="submit" data-give-label>Donate ₱1,000</button>
+        <p>You give once. We never sign you up for a monthly gift.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="h-numbers">
+  <div class="wrap">
+    <h2 id="h-numbers">Check our numbers</h2>
+    <div class="cols">
+      <div class="quote">
+        <h3>Boatyard quote</h3>
+        <dl>
+          <div><dt>Hull</dt><dd>₱400,000</dd></div>
+          <div><dt>Engine</dt><dd>₱250,000</dd></div>
+          <div><dt>Nets and safety gear</dt><dd>₱120,000</dd></div>
+          <div><dt>First three months of fuel</dt><dd>₱80,000</dd></div>
+          <div class="sum"><dt>Total</dt><dd>₱850,000</dd></div>
+        </dl>
+        <button class="link" type="button" data-open="quote">Read the full quote</button>
+      </div>
+      <div class="people">
+        <h3>Who runs Second Tide</h3>
+        <dl>
+          <dt>Ramon, skipper</dt><dd>Decides when it is safe to go out.</dd>
+          <dt>Jomar, crew lead</dt><dd>Trains the crew and counts the sacks.</dd>
+          <dt>Luz, treasurer</dt><dd>Pays the boatyard and publishes each receipt.</dd>
+        </dl>
+        <a class="link" href="mailto:hello@secondtide.example">hello@secondtide.example</a>
+      </div>
+      <div class="ifs">
+        <h3>If it runs low</h3>
+        <p>Parts are bought in order, hull first. We publish what is still missing and keep raising for it.</p>
+        <h3>If it runs high</h3>
+        <p>Every extra ₱5,000 buys another day of fuel, and we list each one here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="share" aria-labelledby="h-share">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-share">Share the high-water mark</h2>
+      <p>Each part gets its own card on the day it is paid for.</p>
+    </div>
+    <ul class="marks" tabindex="0" aria-label="Share cards">
+      <li class="mark" style="--fill:400">
+        <h3>The hull</h3>
+        <div class="float"><img src="/img/boat-h1-800.webp" width="800" height="203" alt="" loading="lazy"></div>
+        <div class="deep"></div><svg class="surface" aria-hidden="true"><path/></svg>
+        <p><span>₱400,000 of ₱850,000</span><button class="link" type="button" data-open="share">Share<span class="sr"> the hull card</span></button></p>
+      </li>
+      <li class="mark locked" style="--fill:650">
+        <h3>The engine</h3>
+        <div class="float"><img src="/img/boat-none-800.webp" width="800" height="203" alt="" loading="lazy"></div>
+        <div class="deep"></div>
+        <p><svg class="lock" viewBox="0 0 20 20" aria-hidden="true"><path d="M4,9 L16,9 L16,18 L4,18 Z M7,9 L7,6 C7,1 13,1 13,6 L13,9"/></svg><span>Opens when the engine is paid for</span></p>
+      </li>
+      <li class="mark locked" style="--fill:770">
+        <h3>The nets</h3>
+        <div class="float"><img src="/img/boat-none-800.webp" width="800" height="203" alt="" loading="lazy"></div>
+        <div class="deep"></div>
+        <p><svg class="lock" viewBox="0 0 20 20" aria-hidden="true"><path d="M4,9 L16,9 L16,18 L4,18 Z M7,9 L7,6 C7,1 13,1 13,6 L13,9"/></svg><span>Opens when the nets are paid for</span></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="after" aria-labelledby="h-after">
+  <img loading="lazy" src="/img/river-1800.webp" srcset="/img/river-900.webp 900w, /img/river-1800.webp 1500w" sizes="100vw" width="1500" height="937" alt="">
+  <div class="wrap">
+    <h2 id="h-after">After day 30, the tide keeps going</h2>
+    <p>This page stays up. It will show the final total, then the build, launch day and the first clean-up.</p>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>This is a concept project. Second Tide is an invented charity, and this page takes no payments. Photographs from <a class="link" href="https://unsplash.com/license">Unsplash</a>.</p><p class="credit"><span>Designed and built by Marn</span> <a class="link" href="https://github.com/marnggo" target="_blank" rel="noopener">GitHub</a> <a class="link" href="https://marn.works" target="_blank" rel="noopener">marn.works</a></p></div></footer>
+
+<div class="bar" inert data-bar>
+  <p><b class="display" data-total>₱512,000</b><span>12 days left</span></p>
+  <button class="btn" type="button" data-donate>Donate</button>
+</div>
+
+<dialog class="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-text" data-lenis-prevent>
+  <div class="notice">
+    <h2 id="welcome-title">This is not a real fundraiser</h2>
+    <p id="welcome-text">Second Tide is a mockup, made to showcase skills and design direction. The charity, its crew and every figure are invented, and although you can try the donation steps, no money is ever taken.</p>
+    <button class="btn" type="button" autofocus data-enter>Explore the mockup</button>
+  </div>
+  <div class="shallows">
+    <svg class="surface" aria-hidden="true"><path/></svg>
+    <p class="credit"><span>Designed and built by Marn</span> <a class="link" href="https://github.com/marnggo" target="_blank" rel="noopener">GitHub</a> <a class="link" href="https://marn.works" target="_blank" rel="noopener">marn.works</a></p>
+  </div>
+</dialog>
+
+<dialog class="river" aria-labelledby="dialog-title" data-lenis-prevent>
+  <div class="hold">
+    <div class="scene" aria-hidden="true">
+      <p class="brand display">Second Tide</p>
+      <div class="lift">
+        <div class="boat"><img src="/img/boat-now-1600.webp" srcset="/img/boat-now-800.webp 800w, /img/boat-now-1600.webp 1600w" sizes="(max-width: 899px) 90vw, 52vw" width="1600" height="406" alt="" loading="lazy" data-boat></div>
+        <div class="deep"></div>
+        <img class="reflection" src="/img/reflection.webp" width="900" height="117" alt="" loading="lazy">
+        <svg class="surface"><path/></svg>
+      </div>
+      <div class="scene-total"><p class="display figure" data-total>₱512,000</p><p data-caption>raised of ₱850,000, with 12 days left</p></div>
+    </div>
+    <div class="panel">
+      <div class="panel-bar">
+        <button class="plain" type="button" data-back>Back</button>
+        <p data-step></p>
+        <button class="plain" type="button" data-close>Close</button>
+      </div>
+      <form class="views" novalidate data-flow>
+
+        <section data-view="amount">
+          <h2 tabindex="-1">What will you send?</h2>
+          <fieldset class="rows">
+            <legend class="sr">Choose a gift</legend>
+            <label><input class="sr" type="radio" name="pick" value="gloves"><i><img src="/img/gloves.webp" width="366" height="453" alt="" loading="lazy"></i><b class="display">₱250</b><span>A pair of gloves</span></label>
+            <label><input class="sr" type="radio" name="pick" value="net" checked><i><img class="on-dark" src="/img/net-light.webp" width="355" height="600" alt="" loading="lazy"><img class="on-light" src="/img/net.webp" width="355" height="600" alt="" loading="lazy"></i><b class="display">₱1,000</b><span>A net</span></label>
+            <label><input class="sr" type="radio" name="pick" value="fuel"><i><img src="/img/fuel.webp" width="420" height="580" alt="" loading="lazy"></i><b class="display">₱5,000</b><span>A day of fuel</span></label>
+            <label><input class="sr" type="radio" name="pick" value="own"><i></i><b class="display small">Your amount</b><span>Goes to the engine</span></label>
+          </fieldset>
+          <p aria-live="polite" data-note></p>
+          <div class="foot"><button class="btn cream" type="submit" data-continue>Continue with ₱1,000</button><p>You give once. There is no monthly option.</p></div>
+        </section>
+
+        <section data-view="own" hidden>
+          <h2 tabindex="-1">Name your amount</h2>
+          <label class="sr" for="own">Amount in pesos</label>
+          <div class="money display"><span aria-hidden="true">₱</span><input id="own" name="own" inputmode="numeric" autocomplete="off" maxlength="9" aria-describedby="own-note"></div>
+          <p class="hint" id="own-note" aria-live="polite">This goes to the engine, the next part to finish.</p>
+          <div class="foot"><button class="btn cream" type="submit">Continue</button></div>
+        </section>
+
+        <section data-view="details" hidden>
+          <h2 tabindex="-1">Where should the receipt go?</h2>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-note"><p class="hint" id="email-note" aria-live="polite">Only for your receipt.</p></div>
+          <div class="field"><label for="name">Name, if you want it on the boat's page</label><input id="name" name="name" autocomplete="given-name"></div>
+          <label class="check"><input type="checkbox" name="launch"><span>Also email me on launch day</span></label>
+          <div class="foot"><button class="btn cream" type="submit">Continue</button></div>
+        </section>
+
+        <section data-view="check" hidden>
+          <h2 tabindex="-1">Ready to raise the water?</h2>
+          <dl class="lines">
+            <div><dt>Your gift</dt><dd data-r="gift"></dd></div>
+            <div><dt>What it buys</dt><dd data-r="buys"></dd></div>
+            <div><dt>Where it goes</dt><dd data-r="goes"></dd></div>
+            <div><dt>How often</dt><dd>Once</dd></div>
+            <div><dt>Receipt to</dt><dd data-r="email"></dd></div>
+          </dl>
+          <p class="note"><b>This is a concept project.</b> No card details are asked for, no money moves, and what you typed stays in this browser tab.</p>
+          <div class="foot"><button class="btn" type="submit" data-r="send"></button><button class="link" type="button" data-go="amount">Change something</button></div>
+        </section>
+
+        <section data-view="sending" class="afloat" hidden>
+          <h2 tabindex="-1" data-r="sending"></h2>
+          <p class="wait">This takes a few seconds.</p>
+        </section>
+
+        <section data-view="failed" hidden>
+          <h2 tabindex="-1" data-r="failed"></h2>
+          <p>You seem to be offline, so the gift did not go through and nothing was taken. Your details are still here, so you can try again.</p>
+          <dl class="lines"><div><dt>Your gift</dt><dd data-r="gift"></dd></div><div><dt>What it buys</dt><dd data-r="buys"></dd></div></dl>
+          <div class="foot"><button class="btn" type="submit" data-r="retry"></button><button class="btn line" type="button" data-go="amount">Choose another amount</button></div>
+        </section>
+
+        <section data-view="thanks" class="afloat" hidden>
+          <h2 tabindex="-1" data-r="thanks"></h2>
+          <p class="display figure" data-total></p>
+          <p data-r="result"></p>
+          <dl class="lines" data-r="lines"></dl>
+          <div class="foot"><button class="btn cream" type="button" data-go="share">Share the boat</button><button class="btn line" type="button" data-close>Back to the river</button></div>
+        </section>
+
+        <section data-view="share" hidden>
+          <h2 tabindex="-1">Pass the hull on</h2>
+          <p>It is the first part to be paid for.</p>
+          <img class="post" src="/img/share-preview.jpg" width="1200" height="630" alt="Share card: the hull, ₱400,000 raised of ₱850,000, with the boat afloat." loading="lazy">
+          <button class="btn cream" type="button" data-share="send">Share the card</button>
+          <div class="pair"><button class="btn line" type="button" data-share="copy">Copy link</button><a class="btn line" href="img/share-hull.jpg" download="second-tide-hull.jpg">Save image</a></div>
+          <p class="hint" aria-live="polite" data-share-note></p>
+          <h3>Two more to come</h3>
+          <ul class="lines"><li><span>The engine card</span><span data-left="1"></span></li><li><span>The nets card</span><span data-left="2"></span></li></ul>
+        </section>
+
+        <section data-view="quote" hidden>
+          <h2 tabindex="-1">The boatyard quote</h2>
+          <p>One flat-bottomed river boat, ready to work. These are sample figures for a concept project.</p>
+          <dl class="lines items">
+            <div><dt>Hull<span>With a canopy and a sealed deck</span></dt><dd>₱400,000</dd></div>
+            <div><dt>Engine<span>Outboard, fitted and tested on the water</span></dt><dd>₱250,000</dd></div>
+            <div><dt>Nets and safety gear<span>Bow net, scoops, gloves, six vests and a ring</span></dt><dd>₱120,000</dd></div>
+            <div><dt>First three months of fuel<span>Sixteen days at ₱5,000 a day</span></dt><dd>₱80,000</dd></div>
+            <div class="sum"><dt>Total</dt><dd>₱850,000</dd></div>
+          </dl>
+          <p class="note">Luz pays the boatyard one part at a time and posts each receipt here.</p>
+        </section>
+
+      </form>
+    </div>
+    <div class="flood" aria-hidden="true"><svg class="surface"><path/></svg></div>
+  </div>
+</dialog>
+</body>
+</html>
